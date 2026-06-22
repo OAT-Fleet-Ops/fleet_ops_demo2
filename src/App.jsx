@@ -502,7 +502,7 @@ function DemoBanner() {
   return (
     <div style={{ background: `linear-gradient(90deg, ${C.navy}, ${C.teal})`, color: C.white, fontSize: 12, padding: "7px 20px", display: "flex", justifyContent: "space-between", alignItems: "center", flexShrink: 0 }}>
       <span>🎯 <strong>DEMO MODE</strong> — Sample data only. No real deliveries or drivers.</span>
-      <span style={{ color: C.mint, fontWeight: 700 }}>FleetOps by OAT</span>
+      <span style={{ color: C.mint, fontWeight: 700 }}>OAT Fleet Ops</span>
     </div>
   );
 }
